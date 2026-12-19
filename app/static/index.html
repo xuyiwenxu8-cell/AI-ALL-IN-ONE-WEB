@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 集合体 · Multi-AI Workbench</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="loginView" class="login-wrap">
+  <div class="login-card">
+    <div class="logo">✦</div><h1>AI 集合体</h1>
+    <p>六个 AI，一个工作台</p>
+    <form id="loginForm">
+      <label for="password">访问密码</label>
+      <input id="password" type="password" placeholder="输入网站管理员提供的密码" required>
+      <button class="primary full" type="submit">登录工作台</button>
+      <div id="loginError" class="error"></div>
+    </form>
+  </div>
+</div>
+<div id="appView" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">✦</span><div><b>AI 集合体</b><small>MULTI-AI WORKBENCH</small></div></div>
+    <div class="side-label">模型选择</div>
+    <div id="providerList" class="provider-list"></div>
+    <div class="side-bottom"><span class="online-dot"></span> 私人工作区 <button id="logoutBtn" class="text-button">退出</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><h2>多 AI 同时回答</h2><p>输入一个问题，多个模型并行分析</p></div><span class="secure">● API 密钥由服务器保管</span></header>
+    <section class="composer">
+      <label for="prompt">你的问题</label>
+      <textarea id="prompt" rows="5" placeholder="例如：帮我用英文回复一位欧洲客户，介绍我们的 6kW 光纤激光切割机，并附上中文参考翻译。"></textarea>
+      <details><summary>高级设置：系统提示词</summary><textarea id="systemPrompt" rows="3">你是一名专业的外贸销售助手，熟悉激光切割设备和国际商务沟通。回答要准确、自然、实用。若用户要求外语回复，请同时提供中文参考翻译。</textarea></details>
+      <div class="composer-actions"><span id="selectedCount">已选择 6 个模型</span><button id="askBtn" class="primary">✦ 同时询问 AI</button></div>
+    </section>
+    <div class="results-head"><h3>AI 回答</h3><button id="copyAllBtn" class="secondary" disabled>复制全部成功答案</button></div>
+    <section id="results" class="results">
+      <div class="empty"><div>✦</div><b>等待你的第一个问题</b><p>选择模型并输入问题，答案会显示在这里。</p></div>
+    </section>
+    <footer>AI 集合体网页版 1.0 · 不同模型的回答可能存在差异，请核实重要信息。</footer>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body></html>

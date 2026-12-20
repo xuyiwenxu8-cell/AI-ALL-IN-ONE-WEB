@@ -1,7 +1,8 @@
 const $ = id => document.getElementById(id);
 const names = [
-  ["chatgpt","ChatGPT"],["deepseek","DeepSeek"],["doubao","豆包"],
-  ["kimi","Kimi"],["qwen","通义千问"],["glm","智谱 GLM"]
+  ["chatgpt","ChatGPT"],["gemini","Gemini"],["doubao","豆包"],
+  ["deepseek","DeepSeek"],["claude","Claude"],["glm","智谱 GLM"],
+  ["kimi","Kimi"],["qwen","通义千问"]
 ];
 let token = sessionStorage.getItem("ai_token") || "";
 let providerInfo = [];
